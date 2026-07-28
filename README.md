@@ -5,14 +5,9 @@ The script uses K-Means, a Machine Learning clustering algorithm, to cluster all
 
 ### Comparison
 
-#### File sizes
-
-![ss](https://user-images.githubusercontent.com/43616959/60655227-055a3d00-9e6b-11e9-9b3c-341ccbf37f00.png)
-
-
  Original Image(dog.png)         |  Compressed Image(dog-compressed.png) 
 -------------------------|-------------------------
-![Original Image](image.png) | ![Compressed Image](image-compressed.png)
+![Original Image](image.jpg) | ![Compressed Image](image-compressed.png)
 
 
 ### Requirements
